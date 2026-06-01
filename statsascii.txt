@@ -1,0 +1,32 @@
+Sorting testascii.bin of size 20480
+Time is 168
+Sorting testascii.bin of size 20480
+Time is 198
+Sorting testascii.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 48
+Time is 5
+Sorting testascii.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 48
+Time is 4
+Sorting testascii.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 48
+Time is 5
+Sorting testascii.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 48
+Time is 5

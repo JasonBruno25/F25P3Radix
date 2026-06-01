@@ -1,0 +1,155 @@
+Sorting input.bin of size 409600
+Time is 8
+Sorting input.bin of size 897024
+Time is 15
+Sorting input.bin of size 897024
+Time is 16
+Sorting input.bin of size 897024
+Time is 25
+Sorting input.bin of size 897024
+Time is 13
+Sorting input.bin of size 897024
+Time is 15
+Sorting input.bin of size 897024
+Time is 14
+Sorting input.bin of size 897024
+Time is 26
+Sorting input.bin of size 897024
+Time is 23
+Sorting tooLoarge.bin of size 901120
+Time is 19
+Sorting input.bin of size 897024
+Time is 41
+Sorting input.bin of size 897024
+Time is 12
+Sorting input.bin of size 897024
+Time is 39
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 32
+Sorting input.bin of size 897024
+Time is 1761591065345
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 1761591065387
+Sorting input.bin of size 897024
+Time is 4
+Sorting tooLoarge.bin of size 0
+Time is 1
+Sorting input.bin of size 0
+Time is 0
+Sorting input.bin of size 897024
+Time is 32
+Sorting input.bin of size 897024
+Time is 6
+Sorting tooLoarge.bin of size 0
+Time is 1
+Sorting input.bin of size 897024
+Time is 5
+Sorting input.bin of size 897024
+Time is 5
+Sorting input.bin of size 897024
+Time is 31
+Sorting tooLoarge.bin of size 0
+Time is 1
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 19
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 5
+Sorting input.bin of size 897024
+Time is 33
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 27
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 16
+Sorting input.bin of size 897024
+Time is 17
+Sorting input.bin of size 897024
+Time is 28
+Sorting input.bin of size 897024
+Time is 15
+Sorting input.bin of size 897024
+Time is 15
+Sorting input.bin of size 897024
+Time is 0
+Sorting input.bin of size 897024
+Time is 16
+Sorting input.bin of size 897024
+Time is 17
+Sorting input.bin of size 897024
+Time is 25
+Sorting input.bin of size 897024
+Time is 12
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 7
+Sorting input.bin of size 897024
+Time is 4
+Sorting tooLoarge.bin of size 0
+Time is 1
+Sorting input.bin of size 0
+Time is 0
+Sorting tooLoarge.bin of size 0
+Time is 0
+Sorting input.bin of size 0
+Time is 0
+Sorting input.bin of size 897024
+Time is 4
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 30
+Sorting input.bin of size 897024
+Time is 27
+Sorting input.bin of size 897024
+Time is 14
+Sorting input.bin of size 897024
+Time is 28
+Sorting input.bin of size 897024
+Time is 14
+Sorting input.bin of size 897024
+Time is 37
+Sorting input.bin of size 897024
+Time is 35
+Sorting input.bin of size 897024
+Time is 3
+Sorting input.bin of size 897024
+Time is 12
+Sorting input.bin of size 897024
+Time is 14
+Sorting input.bin of size 897024
+Time is 30
+Sorting input.bin of size 897024
+Time is 24
+Sorting input.bin of size 897024
+Time is 14
+Sorting input.bin of size 897024
+Time is 25
+Sorting input.bin of size 897024
+Time is 30
+Sorting input.bin of size 897024
+Time is 5
+Number of records: 5120
+Number of blocks: 10
+Block size: 4096 bytes
+Disk reads: 84
+Disk writes: 892

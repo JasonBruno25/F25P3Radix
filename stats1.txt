@@ -1,0 +1,41 @@
+Sorting test1.bin of size 4096
+Time is 37
+Sorting test1.bin of size 4096
+Time is 40
+Sorting test1.bin of size 4096
+Time is 5
+Sorting test1.bin of size 4096
+Number of records: 512
+Number of blocks: 1
+Block size: 4096 bytes
+Disk reads: 12
+Disk writes: 794
+Time is 3
+Sorting test1.bin of size 4096
+Number of records: 512
+Number of blocks: 1
+Block size: 4096 bytes
+Disk reads: 12
+Disk writes: 784
+Time is 4
+Sorting test1.bin of size 4096
+Number of records: 512
+Number of blocks: 1
+Block size: 4096 bytes
+Disk reads: 12
+Disk writes: 789
+Time is 4
+Sorting test1.bin of size 4096
+Number of records: 512
+Number of blocks: 1
+Block size: 4096 bytes
+Disk reads: 12
+Disk writes: 778
+Time is 3
+Sorting test1.bin of size 4096
+Number of records: 512
+Number of blocks: 1
+Block size: 4096 bytes
+Disk reads: 12
+Disk writes: 788
+Time is 4

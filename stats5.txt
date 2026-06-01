@@ -1,0 +1,41 @@
+Sorting test5.bin of size 20480
+Time is 175
+Sorting test5.bin of size 20480
+Time is 162
+Sorting test5.bin of size 20480
+Time is 13
+Sorting test5.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 892
+Time is 16
+Sorting test5.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 892
+Time is 14
+Sorting test5.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 892
+Time is 15
+Sorting test5.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 892
+Time is 13
+Sorting test5.bin of size 20480
+Number of records: 2560
+Number of blocks: 5
+Block size: 4096 bytes
+Disk reads: 44
+Disk writes: 892
+Time is 15
